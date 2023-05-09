@@ -14,4 +14,8 @@ Bugs to look For:
 * Anything that decreases readability
 * Make sure the form works correctly, flags you anytime you leave one section missing, and gives a message when you finish the form 
 
-In any issue that arises, please post them in the "Issues" section of our repository
+In any issue that arises, please post them in the "Issues" section of our repository.
+
+
+Here is a link to the forms to give feedback on:
+https://forms.office.com/Pages/DesignPageV2.aspx?subpage=design&FormId=OUFKmQZ8HkmAmHkAbVdd4BCuvGPbuAxGgvGb1R_GGAFUNUJWVUI4SVhIT0dERkpOUzAwTTI4RU9CUC4u&Token=30a3fb11cde9433889e5877464b892a7
