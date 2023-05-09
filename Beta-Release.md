@@ -18,4 +18,4 @@ In any issue that arises, please post them in the "Issues" section of our reposi
 
 
 Here is a link to the forms to give feedback on:
-https://forms.office.com/Pages/DesignPageV2.aspx?subpage=design&FormId=OUFKmQZ8HkmAmHkAbVdd4BCuvGPbuAxGgvGb1R_GGAFUNUJWVUI4SVhIT0dERkpOUzAwTTI4RU9CUC4u&Token=30a3fb11cde9433889e5877464b892a7
+https://forms.office.com/r/WwuKDHZvQa
